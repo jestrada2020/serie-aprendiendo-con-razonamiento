@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Serie Aprendiendo con Razonamiento</title>
+<meta name="description" content="Estante con los libros de la Serie Aprendiendo con Razonamiento, de John Jairo Estrada Álvarez.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e9e1d2;color:#2b2119;font-family:"DejaVu Sans",Verdana,"Segoe UI",sans-serif;padding:36px 16px 48px}
+header{max-width:1120px;margin:0 auto 26px;text-align:center}
+h1{margin:0;font:700 clamp(28px,5vw,50px)/1.12 "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;text-wrap:balance}
+header p{margin:10px auto 0;max-width:680px;font-size:15px;line-height:1.55;color:#5d4a38;text-wrap:balance}
+header .autor{font-size:19px;font-weight:700;color:#2b2119}
+header .cuenta{margin-top:16px;font-size:14px}
+main{max-width:1120px;margin:auto;padding:18px 18px 0;border-radius:10px 10px 4px 4px;background:linear-gradient(90deg,#4a3420,#7a5735 2% 98%,#4a3420);box-shadow:0 18px 40px rgba(43,33,25,.4)}
+.piso{background:linear-gradient(#1a140f,#2b2119 30%,#35281c)}
+.fila{display:flex;align-items:flex-end;gap:7px;height:322px;padding:22px 20px 0;overflow-x:auto;overflow-y:hidden;scrollbar-color:#a07a52 #1a140f;scrollbar-width:thin}
+.tabla{margin:0;height:38px;display:flex;align-items:center;justify-content:center;background:linear-gradient(#b48a5c,#8a6239 45%,#6d4b2a);box-shadow:0 7px 9px rgba(0,0,0,.45);position:relative}
+.tabla span{font-size:13px;font-weight:700;color:#2b1c0e;background:#d9bd78;border-radius:3px;padding:4px 14px;box-shadow:inset 0 0 0 1px #8f7131}
+.lomo{flex:none;width:74px;height:var(--a);display:flex;flex-direction:column;align-items:center;padding:12px 0 9px;position:relative;color:#f8f1e4;text-decoration:none;border-radius:4px 4px 1px 1px;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(255,255,255,.13) 32%,rgba(0,0,0,.28)),var(--c);box-shadow:0 3px 7px rgba(0,0,0,.6);transition:transform .18s ease-out}
+.lomo::before,.lomo::after{content:"";position:absolute;left:5px;right:5px;height:2px;background:#d4b464}
+.lomo::before{top:33px}.lomo::after{bottom:27px}
+a.lomo:hover,a.lomo:focus-visible{transform:translateY(-10px)}
+a.lomo:focus-visible{outline:3px solid #f2d98a;outline-offset:-3px}
+.lomo b{font-size:15px;line-height:1;color:#f6dd90}
+.lomo small{font-size:11px;line-height:1;color:#f0e2c4}
+.lomo i{font-style:normal;font-size:14.5px;line-height:1.22;writing-mode:vertical-rl;transform:rotate(180deg);flex:1;min-height:0;margin:16px 0 13px;display:flex;align-items:center;justify-content:center;text-align:center;text-wrap:balance}
+.lomo em{font-style:normal;font-size:9.5px;font-weight:700;line-height:1.15;max-width:68px;overflow-wrap:anywhere;text-align:center;color:#2b1c0e;background:#d9bd78;border-radius:2px;padding:3px 2px;margin:0 0 16px}
+.falta{background:none;box-shadow:none;border:2px dashed #a58a68;color:#d5c0a0;padding:10px 0 7px}
+.falta::before,.falta::after{display:none}.falta b,.falta small{color:#d5c0a0}
+footer{max-width:680px;margin:34px auto 0;text-align:center;font-size:14px;line-height:1.55;color:#5d4a38;text-wrap:balance}
+footer p{margin:0 0 6px}footer strong{color:#2b2119}
+@media(prefers-reduced-motion:reduce){.lomo{transition:none}}
+@media(max-width:600px){main{padding:10px 10px 0}.fila{padding:22px 12px 0}}
+</style></head><body>
+<header><h1>Serie Aprendiendo con Razonamiento</h1><p class="autor">John Jairo Estrada Álvarez</p>
+<p>Producida con la asistencia de un enjambre de agentes de inteligencia artificial, que trabaja en una red de cinco computadores caseros, y con la supervisión de Claude, de Anthropic.</p>
+<p class="cuenta" id="cuenta"></p></header>
+<main id="estante"></main>
+<footer><p><strong>© 2026 John Jairo Estrada Álvarez. Todos los derechos reservados.</strong></p>
+<p>Puede leer estos libros y usarlos en clase citando al autor. Venderlos, modificarlos o publicarlos en otro sitio requiere su autorización escrita. El uso indebido podrá dar lugar a acciones legales.</p></footer>
+<noscript><p>Este estante necesita JavaScript. Los libros están en la carpeta «pdf».</p></noscript>
+<script src="libros.js"></script>
+<script>
+const PISOS=["Fundamentos","Álgebra y geometría","Cálculo y ecuaciones diferenciales","Estadística y algoritmos","Física","Programación e inteligencia artificial"];
+const COLOR=["#7a2e2e","#2e4f7a","#2f6b4a","#6b4a2f","#5a2f6b","#7a5a2e","#2e6b6b","#4a4f2e","#6b2f4f","#3a3f5a"];
+const pon=(p,t,txt)=>{const e=document.createElement(t);e.textContent=txt;p.append(e);return e};
+const E=document.getElementById("estante"),libros=window.LIBROS||[];
+PISOS.forEach((tema,n)=>{
+  const s=document.createElement("section");s.className="piso";
+  const f=document.createElement("div");f.className="fila";s.append(f);
+  libros.filter(l=>l.piso===n+1).forEach(l=>{
+    const hay=!!l.pdf,e=document.createElement(hay?"a":"div");
+    e.className="lomo"+(hay?"":" falta");
+    // el color depende del número del libro: todas sus ediciones se reconocen
+    const k=[...l.numero].reduce((a,c)=>a*7+c.charCodeAt(0),0);
+    e.style.setProperty("--c",COLOR[(parseInt(l.numero)+(/\D/.test(l.numero)?3:0))%10]);
+    e.style.setProperty("--a",(264+k%4*9)+"px");
+    const nombre=l.titulo+(l.edicion?", "+l.edicion:"");
+    if(hay){e.href="pdf/"+encodeURIComponent(l.pdf);e.target="_blank";e.rel="noopener";e.title=nombre+" · "+l.paginas+" páginas";e.setAttribute("aria-label","Libro "+l.numero+": "+nombre+", "+l.paginas+" páginas. Abrir el PDF")}
+    else e.title=nombre+" · en preparación";
+    pon(e,"b",l.numero);pon(e,"i",l.titulo);if(l.edicion)pon(e,"em",l.edicion);pon(e,"small",hay?l.paginas:"pronto");
+    f.append(e)});
+  const h=document.createElement("h2");h.className="tabla";pon(h,"span",tema);s.append(h);E.append(s)});
+const ya=libros.filter(l=>l.pdf),pag=ya.reduce((a,l)=>a+l.paginas,0),falta=libros.length-ya.length;
+document.getElementById("cuenta").textContent=ya.length+" libros, "+String(pag).replace(/\B(?=(\d{3})+$)/g,".")+" páginas"+(falta?" y "+falta+" en preparación":"")+". Haga clic en un lomo para abrir el libro.";
+</script>
+</body></html>
