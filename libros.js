@@ -32,7 +32,9 @@ window.LIBROS = [
 {"piso": 6, "numero": "18", "titulo": "Algoritmos de Machine Learning en R/RStudio y Python", "edicion": "", "paginas": 434, "pdf": "18_Machine_Learning_en_R_y_Python.pdf"},
 {"piso": 6, "numero": "19", "titulo": "Linux y Ubuntu con razonamiento", "edicion": "", "paginas": 290, "pdf": "19_Linux_y_Ubuntu_con_razonamiento.pdf"},
 {"piso": 6, "numero": "20", "titulo": "Agentes de IA con razonamiento", "edicion": "", "paginas": 313, "pdf": "20_Agentes_de_IA_con_razonamiento.pdf"},
-{"piso": 6, "numero": "21", "titulo": "Rust con razonamiento", "edicion": "", "paginas": 0, "pdf": ""},
-{"piso": 6, "numero": "22", "titulo": "Seguridad y cajas con razonamiento", "edicion": "", "paginas": 0, "pdf": ""},
-{"piso": 6, "numero": "26", "titulo": "Harness de agentes con razonamiento", "edicion": "", "paginas": 0, "pdf": ""}
+{"piso": 6, "numero": "21", "titulo": "Rust con razonamiento", "edicion": "", "paginas": 432, "pdf": "21_Rust_con_razonamiento.pdf"},
+{"piso": 6, "numero": "22", "titulo": "Seguridad y cajas con razonamiento", "edicion": "", "paginas": 397, "pdf": "22_Seguridad_y_cajas_con_razonamiento.pdf"},
+{"piso": 6, "numero": "26", "titulo": "Harness de agentes con razonamiento", "edicion": "", "paginas": 321, "pdf": "26_Harness_de_agentes_con_razonamiento.pdf"},
+{"piso": 6, "numero": "29", "titulo": "Shiny con R con razonamiento", "edicion": "", "paginas": 180, "pdf": "29_Shiny_con_R_con_razonamiento.pdf"},
+{"piso": 6, "numero": "30", "titulo": "Bookdown con R con razonamiento", "edicion": "", "paginas": 171, "pdf": "30_Bookdown_con_R_con_razonamiento.pdf"}
 ];

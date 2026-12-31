@@ -2,7 +2,7 @@
 
 **John Jairo Estrada Álvarez**
 
-Libros de matemáticas, estadística y programación en los que nada se presenta por autoridad: cada afirmación trae una razón que el lector puede revisar.
+Libros de matemáticas, estadística, física y programación en los que nada se presenta por autoridad: cada afirmación trae una razón que el lector puede revisar.
 
 **Para ver los libros:** entre al [estante de la serie](https://jestrada2020.github.io/serie-aprendiendo-con-razonamiento/) o elija uno en la [lista de libros](#los-libros).
 
@@ -72,8 +72,13 @@ Al final hay un mapa conceptual, una lista de ideas que suelen confundir y las r
 | 18 | [Algoritmos de Machine Learning en R/RStudio y Python](pdf/18_Machine_Learning_en_R_y_Python.pdf) | 434 |
 | 19 | [Linux y Ubuntu con razonamiento](pdf/19_Linux_y_Ubuntu_con_razonamiento.pdf) | 290 |
 | 20 | [Agentes de IA con razonamiento](pdf/20_Agentes_de_IA_con_razonamiento.pdf) | 313 |
+| 21 | [Rust con razonamiento](pdf/21_Rust_con_razonamiento.pdf) | 432 |
+| 22 | [Seguridad y cajas con razonamiento](pdf/22_Seguridad_y_cajas_con_razonamiento.pdf) | 397 |
+| 26 | [Harness de agentes con razonamiento](pdf/26_Harness_de_agentes_con_razonamiento.pdf) | 321 |
+| 29 | [Shiny con R con razonamiento](pdf/29_Shiny_con_R_con_razonamiento.pdf) | 180 |
+| 30 | [Bookdown con R con razonamiento](pdf/30_Bookdown_con_R_con_razonamiento.pdf) | 171 |
 
-**En preparación:** Física I con enfoque paramétrico; Física II: electricidad y magnetismo; Física III: ondas, óptica y calor; Rust con razonamiento; Seguridad y cajas con razonamiento; Harness de agentes con razonamiento.
+**En preparación:** Física I con enfoque paramétrico; Física II: electricidad y magnetismo; Física III: ondas, óptica y calor.
 
 <!-- FIN LIBROS -->
 
