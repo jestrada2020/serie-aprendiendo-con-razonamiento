@@ -27,7 +27,7 @@ window.LIBROS = [
 {"piso": 5, "numero": "24", "titulo": "Física I con enfoque vectorial", "edicion": "", "paginas": 200, "pdf": "24_Fisica_I_enfoque_vectorial.pdf"},
 {"piso": 5, "numero": "25", "titulo": "Física I con enfoque paramétrico", "edicion": "", "paginas": 194, "pdf": "25_Fisica_I_enfoque_parametrico.pdf"},
 {"piso": 5, "numero": "27", "titulo": "Física II: electricidad y magnetismo", "edicion": "", "paginas": 199, "pdf": "27_Fisica_II_electricidad_y_magnetismo.pdf"},
-{"piso": 5, "numero": "28", "titulo": "Física III: ondas, óptica y calor", "edicion": "", "paginas": 0, "pdf": ""},
+{"piso": 5, "numero": "28", "titulo": "Física III: ondas, óptica y calor", "edicion": "", "paginas": 195, "pdf": "28_Fisica_III_ondas_optica_y_calor.pdf"},
 {"piso": 6, "numero": "14", "titulo": "Programación en R con razonamiento", "edicion": "", "paginas": 246, "pdf": "14_Programacion_en_R_con_razonamiento.pdf"},
 {"piso": 6, "numero": "15", "titulo": "Programación en Python con razonamiento", "edicion": "", "paginas": 305, "pdf": "15_Programacion_en_Python_con_razonamiento.pdf"},
 {"piso": 6, "numero": "16", "titulo": "Shiny for Python con razonamiento", "edicion": "", "paginas": 668, "pdf": "16_Shiny_for_Python_con_razonamiento.pdf"},
@@ -36,7 +36,7 @@ window.LIBROS = [
 {"piso": 6, "numero": "20", "titulo": "Agentes de IA con razonamiento", "edicion": "", "paginas": 313, "pdf": "20_Agentes_de_IA_con_razonamiento.pdf"},
 {"piso": 6, "numero": "21", "titulo": "Rust con razonamiento", "edicion": "", "paginas": 432, "pdf": "21_Rust_con_razonamiento.pdf"},
 {"piso": 6, "numero": "22", "titulo": "Seguridad y cajas con razonamiento", "edicion": "", "paginas": 397, "pdf": "22_Seguridad_y_cajas_con_razonamiento.pdf"},
-{"piso": 6, "numero": "26", "titulo": "Harness de agentes con razonamiento", "edicion": "", "paginas": 321, "pdf": "26_Harness_de_agentes_con_razonamiento.pdf"},
+{"piso": 6, "numero": "26", "titulo": "Harness de agentes con razonamiento", "edicion": "", "paginas": 327, "pdf": "26_Harness_de_agentes_con_razonamiento.pdf"},
 {"piso": 6, "numero": "29", "titulo": "Shiny con R con razonamiento", "edicion": "", "paginas": 180, "pdf": "29_Shiny_con_R_con_razonamiento.pdf"},
 {"piso": 6, "numero": "30", "titulo": "Bookdown con R con razonamiento", "edicion": "", "paginas": 171, "pdf": "30_Bookdown_con_R_con_razonamiento.pdf"},
 {"piso": 7, "numero": "32", "titulo": "Física: explicaciones guiadas", "edicion": "", "paginas": 14, "pdf": "", "guiado": "../fisica-explicaciones-guiadas/"}
