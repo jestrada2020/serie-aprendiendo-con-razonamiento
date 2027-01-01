@@ -66,6 +66,8 @@ Al final hay un mapa conceptual, una lista de ideas que suelen confundir y las r
 | 13 | [Matemática algorítmica con razonamiento](pdf/13_Matematica_algoritmica_con_razonamiento.pdf) | 201 |
 | 23 | [Física I con enfoque escalar](pdf/23_Fisica_I_enfoque_escalar.pdf) | 195 |
 | 24 | [Física I con enfoque vectorial](pdf/24_Fisica_I_enfoque_vectorial.pdf) | 200 |
+| 25 | [Física I con enfoque paramétrico](pdf/25_Fisica_I_enfoque_parametrico.pdf) | 194 |
+| 27 | [Física II: electricidad y magnetismo](pdf/27_Fisica_II_electricidad_y_magnetismo.pdf) | 199 |
 | 14 | [Programación en R con razonamiento](pdf/14_Programacion_en_R_con_razonamiento.pdf) | 246 |
 | 15 | [Programación en Python con razonamiento](pdf/15_Programacion_en_Python_con_razonamiento.pdf) | 305 |
 | 16 | [Shiny for Python con razonamiento](pdf/16_Shiny_for_Python_con_razonamiento.pdf) | 668 |
@@ -78,7 +80,13 @@ Al final hay un mapa conceptual, una lista de ideas que suelen confundir y las r
 | 29 | [Shiny con R con razonamiento](pdf/29_Shiny_con_R_con_razonamiento.pdf) | 180 |
 | 30 | [Bookdown con R con razonamiento](pdf/30_Bookdown_con_R_con_razonamiento.pdf) | 171 |
 
-**En preparación:** Física I con enfoque paramétrico; Física II: electricidad y magnetismo; Física III: ondas, óptica y calor.
+**Explicaciones guiadas por Ignacio.** Se abren en el estante o en su propia página:
+
+| N.º | Libro | Capítulos |
+|---|---|---|
+| 32 | [Física: explicaciones guiadas](https://jestrada2020.github.io/fisica-explicaciones-guiadas/) | 14 |
+
+**En preparación:** Física III: ondas, óptica y calor.
 
 <!-- FIN LIBROS -->
 

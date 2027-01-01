@@ -24,23 +24,33 @@ a.lomo:focus-visible{outline:3px solid #f2d98a;outline-offset:-3px}
 .lomo small{font-size:11px;line-height:1;color:#f0e2c4}
 .lomo i{font-style:normal;font-size:14.5px;line-height:1.22;writing-mode:vertical-rl;transform:rotate(180deg);flex:1;min-height:0;margin:16px 0 13px;display:flex;align-items:center;justify-content:center;text-align:center;text-wrap:balance}
 .lomo em{font-style:normal;font-size:9.5px;font-weight:700;line-height:1.15;max-width:68px;overflow-wrap:anywhere;text-align:center;color:#2b1c0e;background:#d9bd78;border-radius:2px;padding:3px 2px;margin:0 0 16px}
+.guia{width:88px;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(255,255,255,.13) 32%,rgba(0,0,0,.28)),#1f2a44}.guia svg{width:44px;height:44px;margin:12px 0 0}.guia i{margin-top:8px}
 .falta{background:none;box-shadow:none;border:2px dashed #a58a68;color:#d5c0a0;padding:10px 0 7px}
 .falta::before,.falta::after{display:none}.falta b,.falta small{color:#d5c0a0}
 footer{max-width:680px;margin:34px auto 0;text-align:center;font-size:14px;line-height:1.55;color:#5d4a38;text-wrap:balance}
 footer p{margin:0 0 6px}footer strong{color:#2b2119}
-@media(prefers-reduced-motion:reduce){.lomo{transition:none}}
+#abierto{position:fixed;inset:0;z-index:10;display:none;padding:14px;background:rgba(26,20,15,.78)}#abierto.ver{display:block}
+#abierto>div{height:100%;max-width:1660px;margin:auto;display:grid;grid-template-columns:278px 1fr;border-radius:8px;overflow:hidden;background:#f7f8fb;box-shadow:0 24px 60px rgba(0,0,0,.6);animation:abre .25s ease-out}@keyframes abre{from{transform:scaleX(.9);opacity:0}}
+#abierto nav{background:#1f2a44;color:#f3f1e8;overflow:auto;padding:18px 12px 24px;font-size:15px;line-height:1.35;scrollbar-width:thin}#abierto h2{margin:0 6px 2px;font:700 21px/1.2 "Palatino Linotype",Palatino,Georgia,serif}#abierto h3{margin:16px 6px 4px;font-size:14px;color:#8ecbff}
+#abierto nav a{display:grid;grid-template-columns:26px 1fr;padding:6px;border-radius:6px;color:inherit;text-decoration:none}#abierto nav a:hover{background:#2c3a5e}#abierto nav a[aria-current]{background:#8ecbff;color:#14203a;font-weight:700}
+#abierto .cerrar,#abierto .todo{font:700 15px "DejaVu Sans",Verdana,sans-serif;border:0;border-radius:6px;padding:10px 14px;cursor:pointer;display:block;width:100%;margin:12px 0 0;text-align:center;text-decoration:none}#abierto .cerrar{background:#d9bd78;color:#2b1c0e}#abierto nav a.todo{display:block;background:none;border:1px solid #5a6b96;color:#f3f1e8}
+#abierto :focus-visible{outline:3px solid #f2d98a;outline-offset:-3px}#abierto iframe{width:100%;height:100%;border:0;display:block}#abierto .hoja{position:relative;min-width:0}#abierto .aviso{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:30px;font-size:17px;line-height:1.5;color:#2b2119;background:#f7f8fb}#abierto .aviso:empty{display:none}#abierto .mas{display:none}
+@media(max-width:900px){#abierto{padding:0}#abierto>div{grid-template-columns:1fr;grid-template-rows:auto 1fr;border-radius:0}#abierto nav{max-height:58vh;padding:10px 12px}#abierto .mas{display:inline-block;font:700 15px "DejaVu Sans",Verdana,sans-serif;background:none;color:#8ecbff;border:1px solid #5a6b96;border-radius:6px;padding:8px 14px}#abierto nav:not(.todo_el_indice) #hojas,#abierto nav:not(.todo_el_indice) .todo{display:none}#abierto .cerrar{display:inline-block;width:auto;margin:0 0 0 8px;padding:9px 14px}#abierto h2{margin-bottom:8px}}
+@media(prefers-reduced-motion:reduce){.lomo{transition:none}#abierto>div{animation:none}}
 @media(max-width:600px){main{padding:10px 10px 0}.fila{padding:22px 12px 0}}
 </style></head><body>
 <header><h1>Serie Aprendiendo con Razonamiento</h1><p class="autor">John Jairo Estrada Álvarez</p>
 <p>Producida con la asistencia de un enjambre de agentes de inteligencia artificial, que trabaja en una red de cinco computadores caseros, y con la supervisión de Claude, de Anthropic.</p>
 <p class="cuenta" id="cuenta"></p></header>
 <main id="estante"></main>
+<div id="abierto" role="dialog" aria-modal="true" aria-labelledby="nombre"><div><nav aria-label="Páginas del libro"><h2 id="nombre"></h2><button class="mas" id="mas">Ver el índice</button><button class="cerrar" id="guardar">Devolver al estante</button><div id="hojas"></div><a class="todo" id="todo" target="_blank" rel="noopener">Leerlo de corrido</a></nav><div class="hoja"><div class="aviso" id="aviso" aria-live="polite"></div></div></div></div>
 <footer><p><strong>© 2026 John Jairo Estrada Álvarez. Todos los derechos reservados.</strong></p>
 <p>Puede leer estos libros y usarlos en clase citando al autor. Venderlos, modificarlos o publicarlos en otro sitio requiere su autorización escrita. El uso indebido podrá dar lugar a acciones legales.</p></footer>
 <noscript><p>Este estante necesita JavaScript. Los libros están en la carpeta «pdf».</p></noscript>
 <script src="libros.js"></script>
 <script>
-const PISOS=["Fundamentos","Álgebra y geometría","Cálculo y ecuaciones diferenciales","Estadística y algoritmos","Física","Programación e inteligencia artificial"];
+const CARA='<svg class="rostro" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3v5" stroke="#7d8798" stroke-width="2"/><circle cx="20" cy="3.5" r="2.4" fill="#35c98b"/><rect x="5" y="8" width="30" height="26" rx="12" fill="#b4bccb"/><rect x="8.500" y="13" width="23" height="11" rx="5.500" fill="#121826"/><circle cx="15" cy="18.500" r="2.500" fill="#4df0ae"/><circle cx="25" cy="18.500" r="2.500" fill="#4df0ae"/><path d="M15 28.500h10" stroke="#121826" stroke-width="2.200" stroke-linecap="round"/></svg>';
+const PISOS=["Fundamentos","Álgebra y geometría","Cálculo y ecuaciones diferenciales","Estadística y algoritmos","Física","Programación e inteligencia artificial","Explicaciones guiadas: Ignacio se las cuenta"];
 const COLOR=["#7a2e2e","#2e4f7a","#2f6b4a","#6b4a2f","#5a2f6b","#7a5a2e","#2e6b6b","#4a4f2e","#6b2f4f","#3a3f5a"];
 const pon=(p,t,txt)=>{const e=document.createElement(t);e.textContent=txt;p.append(e);return e};
 const E=document.getElementById("estante"),libros=window.LIBROS||[];
@@ -48,19 +58,35 @@ PISOS.forEach((tema,n)=>{
   const s=document.createElement("section");s.className="piso";
   const f=document.createElement("div");f.className="fila";s.append(f);
   libros.filter(l=>l.piso===n+1).forEach(l=>{
-    const hay=!!l.pdf,e=document.createElement(hay?"a":"div");
+    const hay=!!(l.pdf||l.guiado),e=document.createElement(hay?"a":"div");
     e.className="lomo"+(hay?"":" falta");
     // el color depende del número del libro: todas sus ediciones se reconocen
     const k=[...l.numero].reduce((a,c)=>a*7+c.charCodeAt(0),0);
     e.style.setProperty("--c",COLOR[(parseInt(l.numero)+(/\D/.test(l.numero)?3:0))%10]);
     e.style.setProperty("--a",(264+k%4*9)+"px");
     const nombre=l.titulo+(l.edicion?", "+l.edicion:"");
-    if(hay){e.href="pdf/"+encodeURIComponent(l.pdf);e.target="_blank";e.rel="noopener";e.title=nombre+" · "+l.paginas+" páginas";e.setAttribute("aria-label","Libro "+l.numero+": "+nombre+", "+l.paginas+" páginas. Abrir el PDF")}
+    if(l.guiado){e.href="#"+l.numero+"/inicio";e.title=nombre+" · "+l.paginas+" capítulos con Ignacio";e.setAttribute("aria-label","Libro "+l.numero+": "+nombre+", "+l.paginas+" capítulos. Abrir aquí, por páginas")}
+    else if(hay){e.href="pdf/"+encodeURIComponent(l.pdf);e.target="_blank";e.rel="noopener";e.title=nombre+" · "+l.paginas+" páginas";e.setAttribute("aria-label","Libro "+l.numero+": "+nombre+", "+l.paginas+" páginas. Abrir el PDF")}
     else e.title=nombre+" · en preparación";
-    pon(e,"b",l.numero);pon(e,"i",l.titulo);if(l.edicion)pon(e,"em",l.edicion);pon(e,"small",hay?l.paginas:"pronto");
+    pon(e,"b",l.numero);if(l.guiado){e.classList.add("guia");e.insertAdjacentHTML("beforeend",CARA)}pon(e,"i",l.titulo);if(l.edicion)pon(e,"em",l.edicion);pon(e,"small",l.guiado?l.paginas+" cap.":hay?l.paginas:"pronto");
     f.append(e)});
   const h=document.createElement("h2");h.className="tabla";pon(h,"span",tema);s.append(h);E.append(s)});
-const ya=libros.filter(l=>l.pdf),pag=ya.reduce((a,l)=>a+l.paginas,0),falta=libros.length-ya.length;
-document.getElementById("cuenta").textContent=ya.length+" libros, "+String(pag).replace(/\B(?=(\d{3})+$)/g,".")+" páginas"+(falta?" y "+falta+" en preparación":"")+". Haga clic en un lomo para abrir el libro.";
+const guia=libros.filter(l=>l.guiado),ya=libros.filter(l=>l.pdf),pag=ya.reduce((a,l)=>a+l.paginas,0),falta=libros.length-ya.length-guia.length;
+document.getElementById("cuenta").textContent=ya.length+" libros, "+String(pag).replace(/\B(?=(\d{3})+$)/g,".")+" páginas"+(guia.length?", "+guia.length+(guia.length>1?" libros guiados":" libro guiado")+" por Ignacio":"")+(falta?" y "+falta+" en preparación":"")+". Haga clic en un lomo para abrir el libro.";
+// El libro guiado vive en su propio repositorio. Aquí solo se abre: la dirección #32/proyectil dice qué libro y qué página, y sirve para compartirla.
+// El índice lo manda el mismo libro; si allá se agrega un capítulo, el estante no se toca.
+const $=i=>document.getElementById(i);let hojas=null,cual=null,plazo=0,lomo=null;
+function cierra(){if(!hojas)return;hojas.remove();hojas=cual=null;clearTimeout(plazo);$("abierto").classList.remove("ver");document.body.style.overflow="";if(lomo)lomo.focus({preventScroll:true})}
+function mira(){const[n,p]=location.hash.slice(1).split("/"),l=libros.find(l=>l.guiado&&l.numero===n);if(!l)return cierra();
+ if(cual===l){hojas.contentWindow.postMessage({ir:p||"inicio"},"*");return}
+ cierra();cual=l;lomo=document.querySelector(`a.lomo[href^="#${n}/"]`);$("nombre").textContent=l.titulo;$("hojas").replaceChildren();$("todo").href=l.guiado+"index.html";$("aviso").textContent="Abriendo el libro…";
+ hojas=document.createElement("iframe");hojas.allow="autoplay; fullscreen";hojas.title=l.titulo;hojas.src=l.guiado+"index.html?hojas#"+(p||"inicio");$("aviso").before(hojas);$("abierto").classList.add("ver");document.body.style.overflow="hidden";$("guardar").focus();
+ plazo=setTimeout(()=>{$("aviso").textContent="El libro no abre todavía. Puede ser la conexión. Espere un momento o use «Leerlo de corrido»."},15000)}
+addEventListener("message",e=>{if(!hojas||e.source!==hojas.contentWindow||!e.data)return;const d=e.data;if(d==="cerrar")return guarda();
+ if(d.indice){clearTimeout(plazo);$("aviso").textContent="";let p=null;$("hojas").replaceChildren();d.indice.forEach(x=>{if(x.p&&x.p!==p){p=x.p;pon($("hojas"),"h3",p)}const a=pon($("hojas"),"a","");a.href="#"+cual.numero+"/"+x.id;a.dataset.h=x.id;pon(a,"span",x.n||"");pon(a,"span",x.t)})}
+ if(d.hoja){$("hojas").querySelectorAll("a").forEach(a=>a.dataset.h===d.hoja?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));indice(false);const h="#"+cual.numero+"/"+d.hoja;if(location.hash!==h)history.replaceState(null,"",h)}});
+const indice=v=>{$("nombre").parentNode.classList.toggle("todo_el_indice",v);$("mas").textContent=v?"Ocultar el índice":"Ver el índice"};$("mas").onclick=()=>indice(!$("nombre").parentNode.classList.contains("todo_el_indice"));
+const guarda=()=>{history.pushState(null,"",location.pathname+location.search);cierra()};$("guardar").onclick=guarda;$("abierto").onclick=e=>{if(e.target===$("abierto"))guarda()};addEventListener("keydown",e=>{if(e.key==="Escape"&&hojas)guarda()});
+addEventListener("hashchange",mira);addEventListener("popstate",mira);mira();
 </script>
 </body></html>
